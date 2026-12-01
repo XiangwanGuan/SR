@@ -571,8 +571,6 @@ DOMAIN-SUFFIX,123860.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
 DOMAIN-SUFFIX,123u.com
@@ -1811,6 +1809,7 @@ DOMAIN-SUFFIX,chaspark.com
 DOMAIN-SUFFIX,chat.top
 DOMAIN-SUFFIX,chatdrama.net
 DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chatwrite.net
 DOMAIN-SUFFIX,chatxiaoxiang.com
 DOMAIN-SUFFIX,chaz.fun
@@ -2969,6 +2968,7 @@ DOMAIN-SUFFIX,gitcode.com
 DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gk100.com
 DOMAIN-SUFFIX,gleeze.com
@@ -6330,6 +6330,7 @@ DOMAIN-SUFFIX,wondercv.com
 DOMAIN-SUFFIX,wonnder.com
 DOMAIN-SUFFIX,wooyun.org
 DOMAIN-SUFFIX,woozooo.com
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workisboring.com
 DOMAIN-SUFFIX,worktile.com
 DOMAIN-SUFFIX,wosaimg.com
