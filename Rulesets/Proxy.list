@@ -53,6 +53,10 @@ DOMAIN,datarouter.apps.netherrealm.com
 DOMAIN,deribit.cdn.prismic.io
 DOMAIN,deutschewelle.h-cdn.com
 DOMAIN,dht.bt251.com
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN,dl.begellhouse.com
 DOMAIN,elib.maruzen.co.jp
 DOMAIN,evan.im
@@ -212,6 +216,9 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN,rss.4040940.xyz
 DOMAIN,rss.datuan.dev
 DOMAIN,rss.littlebaby.life
